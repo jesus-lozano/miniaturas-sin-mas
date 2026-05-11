@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xenos – Miniaturas Sin Más</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .mini-card {
+            background-color: var(--gris-humo);
+            border: 2px solid var(--rojo-caos);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .mini-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 15px var(--rojo-caos);
+        }
+
+        .mini-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .mini-card h4 {
+            color: var(--blanco-sucio);
+            margin-top: 10px;
+        }
+
+        .mini-card p {
+            color: #CCCCCC;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo.webp" width="28" height="28" class="me-2" alt="Logo">
+      <span>Miniaturas Sin Más</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- CATÁLOGO -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="catalogo.html" role="button" data-bs-toggle="dropdown" onclick="location.href='catalogo.html'">
+            Catálogo
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="imperio.html">Imperio</a></li>
+            <li><a class="dropdown-item" href="caos.html">Caos</a></li>
+            <li><a class="dropdown-item" href="xenos.html">Xenos</a></li>
+          </ul>
+        </li>
+
+        <!-- VENTA -->
+        <li class="nav-item">
+          <a class="nav-link" href="venta.html">Venta</a>
+        </li>
+
+        <!-- CONTACTO -->
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- TÍTULO -->
+<section class="container py-4">
+  <h1 class="fw-bold">Xenos</h1>
+  <p class="text-muted">Miniaturas disponibles de las razas alienígenas.</p>
+</section>
+
+<!-- MINIATURAS -->
+<section class="container py-4">
+
+  <div class="row g-4">
+
+    <!-- ORKOS 1 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/orko1.webp" alt="Orko Boyz">
+        <div class="p-3">
+          <h4>Ork Boyz</h4>
+          <p>Orkos básicos, brutales y siempre listos para la pelea.</p>
+          <p class="fw-bold">21,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORKOS 2 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/orko2.webp" alt="Ork Nob">
+        <div class="p-3">
+          <h4>Ork Nob</h4>
+          <p>Orko más grande y fuerte, líder de las peñas.</p>
+          <p class="fw-bold">27,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ELDARS 1 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/eldar1.webp" alt="Eldar Guardian">
+        <div class="p-3">
+          <h4>Guardian Defender</h4>
+          <p>Soldados élficos con armas shuriken de alta precisión.</p>
+          <p class="fw-bold">29,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ELDARS 2 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/eldar2.webp" alt="Eldar Howling Banshee">
+        <div class="p-3">
+          <h4>Howling Banshee</h4>
+          <p>Guerreras veloces y letales, expertas en combate cuerpo a cuerpo.</p>
+          <p class="fw-bold">33,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- NECRONES 1 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/necron1.webp" alt="Necron Warrior">
+        <div class="p-3">
+          <h4>Necron Warrior</h4>
+          <p>Soldados robóticos inmortales armados con rifles gauss.</p>
+          <p class="fw-bold">25,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- NECRONES 2 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/necron2.webp" alt="Necron Immortal">
+        <div class="p-3">
+          <h4>Necron Immortal</h4>
+          <p>Guerreros de élite con armamento gauss devastador.</p>
+          <p class="fw-bold">34,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-3 mt-5">
+  <p class="mb-0">© 2024 Miniaturas Sin Más</p>
+</footer>
+
+<!-- SCRIPT DEL CARRITO -->
+<script>
+function carrito() {
+    alert("No existe esa función. Para implementar un carrito real haría falta JavaScript avanzado y/o PHP. He querido mantenerlo simple.");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

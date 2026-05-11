@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperio – Miniaturas Sin Más</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .mini-card {
+            background-color: var(--gris-humo);
+            border: 2px solid var(--rojo-caos);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .mini-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 15px var(--rojo-caos);
+        }
+
+        .mini-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .mini-card h4 {
+            color: var(--blanco-sucio);
+            margin-top: 10px;
+        }
+
+        .mini-card p {
+            color: #CCCCCC;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo.webp" width="28" height="28" class="me-2" alt="Logo">
+      <span>Miniaturas Sin Más</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- CATÁLOGO -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="catalogo.html" role="button" data-bs-toggle="dropdown" onclick="location.href='catalogo.html'">
+            Catálogo
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="imperio.html">Imperio</a></li>
+            <li><a class="dropdown-item" href="caos.html">Caos</a></li>
+            <li><a class="dropdown-item" href="xenos.html">Xenos</a></li>
+          </ul>
+        </li>
+
+        <!-- VENTA -->
+        <li class="nav-item">
+          <a class="nav-link" href="venta.html">Venta</a>
+        </li>
+
+        <!-- CONTACTO -->
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+<!-- TÍTULO -->
+<section class="container py-4">
+  <h1 class="fw-bold">Imperio</h1>
+  <p class="text-muted">Miniaturas disponibles del Imperio del Hombre.</p>
+</section>
+
+<!-- MINIATURAS -->
+<section class="container py-4">
+
+  <div class="row g-4">
+
+    <!-- SPACE MARINES 1 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/marine1.webp" alt="Space Marine Intercessor">
+        <div class="p-3">
+          <h4>Space Marine Intercessor</h4>
+          <p>Tropa de élite equipada con rifle bólter.</p>
+          <p class="fw-bold">29,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPACE MARINES 2 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/marine2.webp" alt="Space Marine Assault">
+        <div class="p-3">
+          <h4>Space Marine Assault</h4>
+          <p>Unidad de asalto equipada para el combate cuerpo a cuerpo.</p>
+          <p class="fw-bold">32,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ASTRA MILITARUM 1 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/astra1.webp" alt="Astra Militarum Infantry Squad">
+        <div class="p-3">
+          <h4>Infantry Squad</h4>
+          <p>Soldados humanos que forman la columna vertebral del Imperio.</p>
+          <p class="fw-bold">19,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ASTRA MILITARUM 2 -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/astra2.webp" alt="Astra Militarum Heavy Weapons">
+        <div class="p-3">
+          <h4>Heavy Weapons Team</h4>
+          <p>Equipo de armas pesadas para apoyo de fuego.</p>
+          <p class="fw-bold">24,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SORORITAS -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/sororitas.webp" alt="Adepta Sororitas Battle Sister">
+        <div class="p-3">
+          <h4>Battle Sister</h4>
+          <p>Guerreras fanáticas armadas con fe y fuego sagrado.</p>
+          <p class="fw-bold">28,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MECHANICUS -->
+    <div class="col-md-4">
+      <div class="mini-card">
+        <img src="img/mechanicus.webp" alt="Adeptus Mechanicus Skitarii">
+        <div class="p-3">
+          <h4>Skitarii Ranger</h4>
+          <p>Soldados cibernéticos del Culto Mechanicus.</p>
+          <p class="fw-bold">27,99 €</p>
+          <button class="btn btn-primary w-100" onclick="carrito()">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-3 mt-5">
+  <p class="mb-0">© 2024 Miniaturas Sin Más</p>
+</footer>
+
+<!-- SCRIPT DEL CARRITO -->
+<script>
+function carrito() {
+    alert("No existe esa función. Para implementar un carrito real haría falta JavaScript avanzado y/o PHP. He querido mantenerlo simple.");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

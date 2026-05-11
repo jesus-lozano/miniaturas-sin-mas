@@ -1,0 +1,136 @@
+/* ============================
+   PALETA CAOS OSCURO
+   ============================ */
+
+:root {
+    --negro: #000000;
+    --gris-acero: #1E1E1E;
+    --gris-humo: #2A2A2A;
+    --rojo-caos: #8B0000;
+    --rojo-sangre: #6A0000;
+    --blanco-sucio: #E8E8E8;
+}
+
+/* ============================
+   GENERAL
+   ============================ */
+
+body {
+    background-color: var(--gris-acero);
+    color: var(--blanco-sucio);
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4 {
+    color: var(--blanco-sucio);
+    font-weight: 700;
+}
+
+p {
+    color: #CCCCCC;
+}
+
+/* ============================
+   NAVBAR
+   ============================ */
+
+.navbar {
+    background-color: var(--negro) !important;
+}
+
+.navbar-brand span {
+    color: var(--blanco-sucio);
+}
+
+.nav-link {
+    color: var(--blanco-sucio) !important;
+}
+
+.nav-link:hover {
+    color: var(--rojo-caos) !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    background-color: var(--gris-humo);
+    border: 1px solid var(--rojo-caos);
+}
+
+.dropdown-item {
+    color: var(--blanco-sucio);
+}
+
+.dropdown-item:hover {
+    background-color: var(--rojo-caos);
+    color: white;
+}
+
+/* ============================
+   HERO
+   ============================ */
+
+.hero {
+    border: 2px solid var(--rojo-caos);
+}
+
+.hero-text h1 {
+    color: var(--blanco-sucio);
+}
+
+.hero-text p {
+    color: #DDDDDD;
+}
+
+/* ============================
+   BOTONES
+   ============================ */
+
+.btn-primary {
+    background-color: var(--rojo-caos);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--rojo-sangre);
+}
+
+.btn-outline-dark {
+    border-color: var(--rojo-caos);
+    color: var(--rojo-caos);
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--rojo-caos);
+    color: white;
+}
+
+/* ============================
+   SECCIONES
+   ============================ */
+
+section {
+    background-color: var(--gris-acero);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+
+footer {
+    background-color: var(--negro);
+    color: var(--blanco-sucio);
+}
+
+.text-muted {
+    color: var(--blanco-sucio) !important;
+    opacity: 0.85;
+}
+
+/* Dropdown con hover por que bootstap se ha puesto tonto */
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}

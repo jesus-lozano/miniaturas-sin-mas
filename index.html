@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miniaturas Sin Más – Inicio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Dropdown al hacer hover */
+        .dropdown:hover .dropdown-menu {
+            display: block;
+            margin-top: 0;
+        }
+
+        /* Hero */
+        .hero {
+            background-image: url('img/hero.webp'); /* Cambia a tu imagen */
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+            border-radius: 10px;
+        }
+
+        .hero-text {
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="img/logo.webp" width="28" height="28" class="me-2" alt="Logo">
+      <span>Miniaturas Sin Más</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- CATÁLOGO -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="catalogo.html" role="button" data-bs-toggle="dropdown" onclick="location.href='catalogo.html'">
+            Catálogo
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="imperio.html">Imperio</a></li>
+            <li><a class="dropdown-item" href="caos.html">Caos</a></li>
+            <li><a class="dropdown-item" href="xenos.html">Xenos</a></li>
+          </ul>
+        </li>
+
+        <!-- VENTA -->
+        <li class="nav-item">
+          <a class="nav-link" href="venta.html">Venta</a>
+        </li>
+
+        <!-- CONTACTO -->
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+<!-- HERO -->
+<section class="container py-4">
+  <div class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h1>Warhammer 40K</h1>
+      <p>Compra y venta de miniaturas de todas las facciones</p>
+    </div>
+  </div>
+</section>
+
+<!-- DESCRIPCIÓN GENERAL -->
+<section class="container">
+  <h2 class="fw-semibold mb-3">¿Qué es Miniaturas Sin Más?</h2>
+  <p>
+    Miniaturas Sin Más es una plataforma dedicada a la compra y venta de miniaturas de Warhammer 40K.
+    Aquí podrás encontrar figuras nuevas, usadas, pintadas, sin montar, de colección o listas para jugar.
+    Nuestro objetivo es conectar a aficionados, coleccionistas y jugadores en un espacio seguro y sencillo.
+  </p>
+</section>
+
+<!-- FACCIONES -->
+<section class="container">
+  <h2 class="fw-semibold mb-4">Facciones de Warhammer 40K</h2>
+
+  <h4>Imperio</h4>
+  <p>
+    El Imperio del Hombre es la mayor fuerza humana de la galaxia. Desde los disciplinados Astra Militarum
+    hasta los legendarios Space Marines, representan la resistencia de la humanidad frente al caos.
+  </p>
+
+  <h4>Caos</h4>
+  <p>
+    El Caos corrompe todo lo que toca. Marines traidores, demonios y cultistas sirven a los Dioses Oscuros
+    en su eterna guerra contra el Imperio.
+  </p>
+
+  <h4>Xenos</h4>
+  <p>
+    Razas alienígenas que buscan dominar, consumir o destruir la galaxia. Desde los antiguos Necrones hasta
+    los voraces Tiranidos, cada facción tiene su propia agenda.
+  </p>
+
+  <h4>Orkos</h4>
+  <p>
+    Los Orkos viven para la guerra. Caóticos, ruidosos y brutales, forman una de las amenazas más impredecibles
+    del universo 40K.
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-3 mt-5">
+  <p class="mb-0">© 2024 Miniaturas Sin Más</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
